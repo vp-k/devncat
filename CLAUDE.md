@@ -52,8 +52,7 @@ Key command: `/full-auto <requirements>` (runs all phases), plus standalone comm
 
 리뷰 모드: `solo`(Claude 서브에이전트 3개 병렬, 폴백 순차) / `codex`(기본, Claude+codex 2자) / `dual`(codex 2회 분할 병렬 독립 리뷰+Claude, 3자) / `teams`.
 게이트 결과는 스크립트만 `verification.json`에 기록하고, stop-hook이 그 기록을 fail-closed로 검사한다. 모델 자기신고로는 완주할 수 없다.
-기획 Phase가 인수 테스트와 SPEC을 해시로 동결한다. 바꾸려면 사용자 승인을 받아 `acceptance-unlock` 후 재동결한다.
-결정은 `shared-gate.sh record-decision`으로 이유와 함께 `.claude/acl-decisions.jsonl`에 남긴다. 테스트는 `tests/*.bats`, 검사를 더하는 기준은 `CONTRIBUTING.md`.
+기획 Phase가 인수 테스트와 SPEC을 해시로 동결한다. 바꾸려면 사용자 승인을 받아 `acceptance-unlock` 후 재동결한다. 결정은 `shared-gate.sh record-decision`으로 이유와 함께 `.claude/acl-decisions.jsonl`에 남긴다. 테스트는 `tests/*.bats`, 검사를 더하는 기준은 `CONTRIBUTING.md`.
 보고 작성 규칙의 단일 출처는 `rules/report-writing-rules.md`이고, session-start 훅이 매 세션 주입한다. 규칙을 바꿀 때는 그 파일만 고친다.
 
 릴리스 기록: `plugins/auto-complete-loop/CHANGELOG.md`
