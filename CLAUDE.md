@@ -25,9 +25,9 @@ plugins/
 
 ## Plugins
 
-> 플러그인마다 하는 일, 주요 명령, 지켜야 할 경계만 쓴다. 설명은 5줄 이하, 한 줄은 300자 이하로 둔다.
-> 버전별 변경 내역은 `plugins/<플러그인>/CHANGELOG.md`에 쓰고, 여기에는 쓰지 않는다.
-> 이 섹션에 릴리스 노트가 쌓여 파일이 74KB까지 커진 적이 있다.
+> 플러그인마다 하는 일, 주요 명령, 지켜야 할 경계만 쓴다. 버전별 변경 내역은 `plugins/<플러그인>/CHANGELOG.md`에 쓰고, 여기에는 쓰지 않는다.
+> 상한: 파일 전체 20,000바이트, 플러그인 설명 5줄, 이 섹션의 한 줄 300자. 설명 줄에서 빈 줄, `Key command` 줄, `릴리스 기록:` 줄은 세지 않는다.
+> `scripts/check-claude-md.py`가 커밋 때 이 상한을 검사하고, 넘으면 커밋을 막는다. 이 섹션에 릴리스 노트가 쌓여 파일이 74KB까지 커진 적이 있다.
 
 ### flutter-craft (v1.4.2)
 Flutter Feature-Driven Development with Clean Architecture. Provides a full workflow: brainstorm → plan → execute → verify → finish. Enforces Clean Architecture layer order (domain → data → presentation) and priority-based testing (Repository → State → Widget).
@@ -181,6 +181,9 @@ git push
 ```bash
 # 클론 후 서브모듈 초기화
 git submodule init && git submodule update
+
+# 클론 후 한 번: 커밋 때 CLAUDE.md 크기 검사 켜기 (.githooks/pre-commit)
+git config core.hooksPath .githooks
 
 # 모든 서브모듈 최신으로 업데이트
 git submodule foreach 'git checkout main && git pull'

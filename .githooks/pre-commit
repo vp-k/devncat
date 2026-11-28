@@ -1,0 +1,14 @@
+#!/bin/sh
+# Refuse a commit whose staged root CLAUDE.md breaks the size limits.
+# Turn it on once per clone: git config core.hooksPath .githooks
+root=$(git rev-parse --show-toplevel) || exit 1
+# Commits that leave CLAUDE.md alone have nothing to check.
+git diff --cached --quiet -- CLAUDE.md && exit 0
+# Use the first Python that starts. The Store alias on Windows is on PATH but does not start.
+for py in python3 python py; do
+  if command -v "$py" >/dev/null 2>&1 && "$py" -c "" </dev/null >/dev/null 2>&1; then
+    exec "$py" "$root/scripts/check-claude-md.py" --staged
+  fi
+done
+echo "pre-commit: 시작되는 Python이 없어 CLAUDE.md 검사를 건너뜁니다. 커밋은 막지 않습니다." >&2
+exit 0
