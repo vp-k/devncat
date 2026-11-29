@@ -81,7 +81,7 @@ CLI: `python -m open_reach.engine {fetch|search|explain|bench|compare|baseline|r
 
 Key command: `/open-reach <URL>` (배치 `fetch --batch`, 검색 `search "<질의>"`)
 
-### web-pipeline (v2.19.0)
+### web-pipeline (v2.19.1)
 웹 프로젝트에 위험 등급(T0–T4), 추적되는 작업(`Docs/Work/<TaskId>/`), 실제 검증 증거, 승인 게이트, 내구성 있는 작업 큐를 도입·운영하는 파이프라인. 엔진(Python 3.11+)은 프로젝트 안에 복사되어 `python -m web_pipeline …`로 돌고, 플러그인은 도입·진단·업그레이드·복원만 맡는다(`scripts/pipeline.py`, kit 해시 검증). 표준 정책은 로컬 리뷰 + 사용자 영수증, 엄격 정책은 서명. codex-web-pipeline 2.10.1에서 이어짐.
 
 Key commands: `/web-pipeline:adopt`, `/web-pipeline:status`, `/web-pipeline:task <TaskId>`, `/web-pipeline:loop`, `/web-pipeline:upgrade`
