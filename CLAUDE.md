@@ -34,7 +34,7 @@ Flutter Feature-Driven Development with Clean Architecture. Provides a full work
 
 Key commands: `/brainstorm`, `/plan`, `/execute`
 
-### design-polish (v2.8.2)
+### design-polish (v2.8.3)
 Design polishing with WCAG accessibility checks. Has a built-in BM25 search engine over design knowledge (styles, palettes, typography pairings; counts in `node scripts/search.cjs --help`). Requires `npm install` for puppeteer + axe-core (see "design-polish Setup").
 Health Score는 렌더 DOM 실측으로 매긴다. 적용 뒤에는 다시 캡처해 before/after를 비교하고, 회귀면 롤백한다.
 디자인 계약(`.design-polish/DESIGN.md` + `design-decisions.json`)을 저장해 두고, 토큰 드리프트 래칫이 기존 위반은 동결하고 신규 위반만 막는다.
@@ -45,7 +45,7 @@ Health Score는 렌더 DOM 실측으로 매긴다. 적용 뒤에는 다시 캡�
 
 Key commands: `/design-polish`, `/design-renewal`
 
-### auto-complete-loop (v4.27.2)
+### auto-complete-loop (v4.27.3)
 AI coding completion framework with Ralph Loop + DoD/SPEC/TDD verification. Orchestrates full project lifecycle: PM Planning → Doc Planning → Implementation → Code Review → Verification.
 
 Key command: `/full-auto <requirements>` (runs all phases), plus standalone commands like `/plan-docs-full` (PM + Doc planning only with 4 strict gates), `/code-review-loop`, `/plan-docs-auto`, `/implement-docs-auto`
@@ -70,7 +70,7 @@ AI 토론 워크플로우. 실제 codex 바이너리를 Bash로 직접 호출해
 
 Key command: `/roundtable <프로젝트 경로 또는 설명>`
 
-### open-reach (v2.2.0)
+### open-reach (v2.2.1)
 리서치 중 공개 소스가 표준 fetch(WebFetch/curl)로 막혔을 때(WAF 403·JS 챌린지·봇 차단) 쓰는 도구. 허용되는 공개 접근 경로를 차례로 시도해 성공하면 본문 마크다운을, 실패하면 분류된 사유와 시도 이력(attempts)을 남긴다.
 티어: HTTP(T1, `curl_cffi`가 있으면 TLS 임퍼소네이션), 자기선언 대체 경로(선언된 feed·amphtml·oembed 등만), Phase 0 공개 플랫폼 어댑터, 브라우저(T2, `--allow-browser` opt-in), 공개 아카이브(Wayback, 마지막 티어).
 **경계(NG-1~NG-13)는 코드 정책 계층에서 fail-closed로 강제하고, 완화·개정은 사용자 승인 없이 하지 않는다.** 로그인월·페이월은 돌파하지 않고 보고만 한다(종료코드 2). 인증 우회·CAPTCHA 해결·프록시 로테이션·지속 신원 위장은 없고, 경계 사유로는 아카이브 티어에 들어가지 않는다.
