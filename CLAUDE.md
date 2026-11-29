@@ -34,7 +34,7 @@ Flutter Feature-Driven Development with Clean Architecture. Provides a full work
 
 Key commands: `/brainstorm`, `/plan`, `/execute`
 
-### design-polish (v2.8.3)
+### design-polish (v2.8.4)
 Design polishing with WCAG accessibility checks. Has a built-in BM25 search engine over design knowledge (styles, palettes, typography pairings; counts in `node scripts/search.cjs --help`). Requires `npm install` for puppeteer + axe-core (see "design-polish Setup").
 Health Score는 렌더 DOM 실측으로 매긴다. 적용 뒤에는 다시 캡처해 before/after를 비교하고, 회귀면 롤백한다.
 디자인 계약(`.design-polish/DESIGN.md` + `design-decisions.json`)을 저장해 두고, 토큰 드리프트 래칫이 기존 위반은 동결하고 신규 위반만 막는다.
