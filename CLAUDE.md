@@ -29,7 +29,7 @@ plugins/
 > 상한: 파일 전체 20,000바이트, 플러그인 설명 5줄, 이 섹션의 한 줄 300자. 설명 줄에서 빈 줄, `Key command` 줄, `릴리스 기록:` 줄은 세지 않는다.
 > `scripts/check-claude-md.py`가 커밋 때 이 상한을 검사하고, 넘으면 커밋을 막는다. 이 섹션에 릴리스 노트가 쌓여 파일이 74KB까지 커진 적이 있다.
 
-### flutter-craft (v1.4.2)
+### flutter-craft (v1.5.0)
 Flutter Feature-Driven Development with Clean Architecture. Provides a full workflow: brainstorm → plan → execute → verify → finish. Enforces Clean Architecture layer order (domain → data → presentation) and priority-based testing (Repository → State → Widget).
 
 Key commands: `/brainstorm`, `/plan`, `/execute`
@@ -45,7 +45,7 @@ Health Score는 렌더 DOM 실측으로 매긴다. 적용 뒤에는 다시 캡�
 
 Key commands: `/design-polish`, `/design-renewal`
 
-### auto-complete-loop (v4.29.3)
+### auto-complete-loop (v4.30.0)
 AI coding completion framework with Ralph Loop + DoD/SPEC/TDD verification. Orchestrates full project lifecycle: PM Planning → Doc Planning → Implementation → Code Review → Verification.
 
 Key command: `/full-auto <requirements>` (runs all phases), plus standalone commands like `/plan-docs-full` (PM + Doc planning only with 4 strict gates), `/code-review-loop`, `/plan-docs-auto`, `/implement-docs-auto`
