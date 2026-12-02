@@ -45,7 +45,7 @@ Health Score는 렌더 DOM 실측으로 매긴다. 적용 뒤에는 다시 캡�
 
 Key commands: `/design-polish`, `/design-renewal`
 
-### auto-complete-loop (v4.31.0)
+### auto-complete-loop (v4.32.0)
 AI coding completion framework with Ralph Loop + DoD/SPEC/TDD verification. Orchestrates full project lifecycle: PM Planning → Doc Planning → Implementation → Code Review → Verification.
 
 Key command: `/full-auto <requirements>` (runs all phases), plus standalone commands like `/plan-docs-full` (PM + Doc planning only with 4 strict gates), `/code-review-loop`, `/plan-docs-auto`, `/implement-docs-auto`
@@ -81,7 +81,7 @@ CLI: `python -m open_reach.engine {fetch|search|explain|bench|compare|baseline|r
 
 Key command: `/open-reach <URL>` (배치 `fetch --batch`, 검색 `search "<질의>"`)
 
-### web-pipeline (v2.20.0)
+### web-pipeline (v2.21.0)
 웹 프로젝트에 위험 등급(T0–T4), 추적되는 작업(`Docs/Work/<TaskId>/`), 실제 검증 증거, 승인 게이트, 내구성 있는 작업 큐를 도입·운영하는 파이프라인. 엔진(Python 3.11+)은 프로젝트 안에 복사되어 `python -m web_pipeline …`로 돌고, 플러그인은 도입·진단·업그레이드·복원만 맡는다(`scripts/pipeline.py`, kit 해시 검증). 표준 정책은 로컬 리뷰 + 사용자 영수증, 엄격 정책은 서명. codex-web-pipeline 2.10.1에서 이어짐.
 
 Key commands: `/web-pipeline:adopt`, `/web-pipeline:status`, `/web-pipeline:task <TaskId>`, `/web-pipeline:loop`, `/web-pipeline:upgrade`
