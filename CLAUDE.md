@@ -45,7 +45,7 @@ Health Score는 렌더 DOM 실측으로 매긴다. 적용 뒤에는 다시 캡�
 
 Key commands: `/design-polish`, `/design-renewal`
 
-### auto-complete-loop (v4.33.0)
+### auto-complete-loop (v4.34.0)
 AI coding completion framework with Ralph Loop + DoD/SPEC/TDD verification. Orchestrates full project lifecycle: PM Planning → Doc Planning → Implementation → Code Review → Verification.
 
 Key command: `/full-auto <requirements>` (runs all phases), plus standalone commands like `/plan-docs-full` (PM + Doc planning only with 4 strict gates), `/code-review-loop`, `/plan-docs-auto`, `/implement-docs-auto`
